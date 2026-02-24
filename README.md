@@ -3,6 +3,15 @@
 [![Security Engineering](https://img.shields.io/badge/focus-Cloud%20Security-blue?style=flat-square)](/)
 [![AWS](https://img.shields.io/badge/platform-AWS-orange?style=flat-square&logo=amazon-aws)](/)
 [![NIST](https://img.shields.io/badge/framework-NIST%20800--53-green?style=flat-square)](/)
+[![Security+](https://img.shields.io/badge/cert-CompTIA%20Security%2B-red?style=flat-square)](/)
+
+## About
+
+I'm a defensive security practitioner focused on hypothesis-driven threat hunting, cloud governance, and NIST-aligned control implementation. This portfolio documents hands-on lab work across AWS security architecture, detection engineering, and RMF compliance — built to reflect operational rigor, not just tool familiarity.
+
+> 🔎 I also run **[Recon Hygiene](https://reconhygiene.com)** — a defensive security platform documenting threat hunt reports, exposure analysis, MITRE ATT&CK technique mapping, and detection methodology.
+
+---
 
 ## What This Repo Is
 
@@ -21,6 +30,7 @@ This portfolio targets roles in **cloud security engineering, DevSecOps, and gov
 | 📊 Logging & Detection | Centralized CloudTrail/CloudWatch SIEM-lite pipeline |
 | 🌐 App Security | Web app hardening with WAF, Secrets Manager, TLS |
 | 📋 GRC / Documentation | RMF mini ATO package with SSP-style artifacts |
+| 🎓 Credentials | CompTIA Security+ · Google Cybersecurity Professional Certificate |
 
 ---
 
@@ -62,6 +72,5 @@ This portfolio targets roles in **cloud security engineering, DevSecOps, and gov
 
 ## Contact
 
-- 🔗 LinkedIn: *(add your LinkedIn URL)*
-- 📧 Email: *(add your email)*
-- 🌐 Website: *(add if applicable)*
+- 🔗 LinkedIn: [ryan-thompson-08a254355](https://www.linkedin.com/in/ryan-thompson-08a254355/)
+- 🌐 Recon Hygiene: [reconhygiene.com](https://reconhygiene.com)
