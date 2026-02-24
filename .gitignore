@@ -1,0 +1,44 @@
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfplan
+.terraform.lock.hcl
+*.tfvars
+!*.example.tfvars
+
+# AWS credentials — NEVER commit these
+.env
+.env.*
+credentials
+aws_credentials
+*_credentials.json
+*_key.json
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Editor artifacts
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Secrets / keys
+*.pem
+*.key
+*.p12
+*.pfx
+*secret*
+*password*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Logs (add specific log samples to evidence/ folders manually)
+*.log
